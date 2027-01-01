@@ -18,7 +18,7 @@
 					"source": {
 						"type": "AzureSqlSource",
 						"sqlReaderQuery": {
-							"value": "select table_id from ctrl.table_config where is_active=1 and source_system='@{pipeline().parameters.source_system}'",
+							"value": "SELECT table_id\r\nFROM ctrl.table_config\r\nWHERE is_active = 1\r\nAND source_system = 'neon_postgres';",
 							"type": "Expression"
 						},
 						"queryTimeout": "02:00:00",
@@ -62,7 +62,7 @@
 							"typeProperties": {
 								"variableName": "test",
 								"value": {
-									"value": "@item().table_id",
+									"value": "@string(item().table_id)",
 									"type": "Expression"
 								}
 							}
