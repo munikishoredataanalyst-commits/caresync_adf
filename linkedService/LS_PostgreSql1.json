@@ -4,9 +4,9 @@
 		"annotations": [],
 		"type": "PostgreSqlV2",
 		"typeProperties": {
-			"server": "postgresql",
+			"server": "localhost",
 			"port": 5432,
-			"database": "localhost",
+			"database": "postgres",
 			"username": "postgres",
 			"password": {
 				"type": "AzureKeyVaultSecret",
